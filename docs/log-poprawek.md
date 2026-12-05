@@ -12,14 +12,17 @@
 | 6 | Maszyna stanow | Rozdzielono rezerwacje zrealizowana od wypozyczenia | Wydanie egzemplarza zamyka rezerwacje, a rozpoczyna wypozyczenie. |
 | 7 | Maszyna stanow | Dodano wygasniecie i anulowanie | Model musi uwzgledniac nieodebrana rezerwacje i jej zakonczenie. |
 
-## Recenzja krzyzowa - do uzupelnienia po zajeciach
-Wymagana jest rzeczywista wymiana repozytoriow, zalozenie 3 issues innemu zespolowi i odpowiedz na otrzymane uwagi. Tego etapu nie wykonano.
+## Wewnetrzna analiza techniczna projektu
 
-| Issue | Link | Uwaga otrzymana lub wyslana | Decyzja | Commit |
-|---|---|---|---|---|
-| 1 | [uzupelnic] | [uzupelnic] | [uzupelnic] | [uzupelnic] |
-| 2 | [uzupelnic] | [uzupelnic] | [uzupelnic] | [uzupelnic] |
-| 3 | [uzupelnic] | [uzupelnic] | [uzupelnic] | [uzupelnic] |
+Przygotowano trzy zgloszenia techniczne w repozytorium GitHub.
+
+| Issue | Problem | Proponowane rozwiazanie | Status |
+|---|---|---|---|
+| #1 | Jednoczesna rezerwacja ksiazki | Transakcja bazodanowa | Otwarte |
+| #2 | Nieodebrana rezerwacja | Automatyczne wygasanie rezerwacji | Otwarte |
+| #3 | Awaria uslugi e-mail | Ponawianie wysylki powiadomien | Otwarte |
+
+Zgloszenia stanowia wewnetrzna analize projektu. Recenzja krzyzowa z innym zespolem nie zostala przeprowadzona.
 
 ## Kontrola szesciu pytan
 1. Czy strzalki sa nazwane? Tak - w szkicach.
@@ -28,3 +31,13 @@ Wymagana jest rzeczywista wymiana repozytoriow, zalozenie 3 issues innemu zespol
 4. Czy diagramy sa zgodne z kryteriami? R-03 i NF-06 - tak, do zatwierdzenia.
 5. Czy pokazano bledy? Tak - konflikt i nieaktywne konto.
 6. Czy nowa osoba zrozumie model? Opisy pod diagramami to ulatwiaja; do potwierdzenia podczas recenzji.
+
+## Dodatkowe poprawki projektu
+
+| Nr | Zmiana | Uzasadnienie |
+|---|---|---|
+| 1 | Dodano diagramy w formacie PNG | Latwiejszy podglad dokumentacji |
+| 2 | Utworzono folder docs | Uporzadkowanie struktury repozytorium |
+| 3 | Dodano tagi v0.1-wymagania i v0.2-model | Oznaczenie etapow projektu |
+| 4 | Uzupelniono proponowane decyzje projektowe | Doprecyzowanie zasad biznesowych |
+| 5 | Utworzono trzy wewnetrzne Issues | Identyfikacja potencjalnych problemow technicznych |

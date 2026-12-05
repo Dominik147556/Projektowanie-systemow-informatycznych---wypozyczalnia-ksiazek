@@ -38,8 +38,25 @@ Obslugujemy fizyczne egzemplarze ksiazek w jednej bibliotece. E-mail jest usluga
 2. Czy mozna zarezerwowac ksiazke bez logowania? Proponowane: nie.
 3. Czy kolejka dotyczy tytulu czy konkretnego egzemplarza? Do uzgodnienia.
 4. Co zrobic, gdy usluga e-mail nie dziala? Proponowane: zachowac rezerwacje i ponowic wysylke.
+
 5. Kto moze anulowac rezerwacje po jej potwierdzeniu? Do uzgodnienia.
 6. Czy wypozyczenie bez rezerwacji jest dozwolone przy ladzie biblioteki? Do uzgodnienia.
+
+## Do wykonania na zajeciach
+
+Przeprowadzic event storming bez AI, uzgodnic nazwy i kolejnosc, zrobic zdjecie tablicy i zaktualizowac tabele.
+
+## Proponowane decyzje projektowe
+
+1. Czytelnik ma 48 godzin na odbior zarezerwowanej ksiazki.
+2. Rezerwacja wymaga zalogowania do systemu.
+3. Kolejka oczekujacych dotyczy tytulu ksiazki, a nie konkretnego egzemplarza.
+4. Awaria uslugi e-mail nie powoduje anulowania rezerwacji. System ponawia probe wysylki.
+5. Rezerwacje moze anulowac czytelnik lub bibliotekarz.
+6. Wypozyczenie bez wczesniejszej rezerwacji jest mozliwe, jezeli egzemplarz jest dostepny.
+
+Powyzsze decyzje stanowia propozycje zasad biznesowych do zatwierdzenia przez grupe.
+
 
 ## Do wykonania na zajeciach
 Przeprowadzic event storming bez AI, uzgodnic nazwy i kolejnosc, zrobic zdjecie tablicy i zaktualizowac te tabele.

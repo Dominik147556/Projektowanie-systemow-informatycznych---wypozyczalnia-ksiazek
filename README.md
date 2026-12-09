@@ -67,4 +67,45 @@ Diagramy dostepne sa w formacie PNG oraz Mermaid.
 Recenzja krzyzowa nie zostala przeprowadzona.
 Samodzielny event storming pozostaje do potwierdzenia.
 
+
+## Laboratorium 3 - Architektura i szkielet aplikacji
+
+W ramach laboratorium wykonano:
+
+- Wybor stylu architektury systemu.
+- Przygotowanie trzech decyzji architektonicznych (ADR).
+- Aktualizacje diagramu C4 - poziom 2.
+- Zdefiniowanie atrybutow jakosci.
+- Krytyke architektury z wykorzystaniem AI.
+- Utworzenie szkieletu aplikacji BookFlow.
+- Podzial aplikacji na moduly: users, catalog, reservations, loans, notifications.
+- Uruchomienie serwera FastAPI.
+- Testy endpointow GET / oraz GET /health.
+
+### Uruchomienie aplikacji
+
+Instalacja zaleznosci:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Uruchomienie serwera:
+
+```bash
+python -m uvicorn src.main:app --reload
+```
+
+Dokumentacja API:
+
+http://127.0.0.1:8000/docs
+
+### Wyniki testow
+
+- GET / - HTTP 200 OK
+- GET /health - HTTP 200 OK
+
+Wersja aplikacji: 0.3.0
+
+
 Oba tagi utworzono po przeslaniu dokumentacji obu laboratoriow do repozytorium.
